@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Local manifest for Samsung Galaxy A52s 5G (a52sxq)
+  Put in .repo/local_manifests/ and run `repo sync`.
+-->
+<manifest>
+  <remote name="a52sxq-gh" fetch="https://github.com/" />
+
+  <!-- Device trees -->
+  <project path="device/samsung/a52sxq" name="isaiahscape/android_device_samsung_a52sxq" remote="a52sxq-gh" revision="pixel" />
+  <project path="device/samsung/sm7325-common" name="isaiahscape/android_device_samsung_sm7325-common" remote="a52sxq-gh" revision="pixel-k612" />
+
+  <!-- Kernel (6.12) -->
+  <project path="kernel/samsung/sm7325" name="isaiahscape/android_kernel_samsung_sm7325" remote="a52sxq-gh" revision="linux-6.12" clone-depth="1" />
+
+  <!-- Vendor (TheMuppets) -->
+  <project path="vendor/samsung/a52sxq" name="TheMuppets/proprietary_vendor_samsung_a52sxq" remote="a52sxq-gh" revision="lineage-24.0" clone-depth="1" />
+  <project path="vendor/samsung/sm7325-common" name="TheMuppets/proprietary_vendor_samsung_sm7325-common" remote="a52sxq-gh" revision="lineage-24.0" clone-depth="1" />
+
+  <!-- Hardware (from sm7325-common custom.dependencies) -->
+  <project path="hardware/samsung" name="isaiahscape/android_hardware_samsung" remote="a52sxq-gh" revision="pixel" />
+  <project path="hardware/samsung_slsi/nfc" name="LineageOS/android_hardware_samsung_slsi_nfc" remote="a52sxq-gh" revision="lineage-24.0" />
+  <project path="hardware/lineage/generic-ims" name="LineageOS/android_hardware_lineage_generic-ims" remote="a52sxq-gh" revision="lineage-24.0" />
+
+  <!-- NectarLink -->
+  <project path="packages/apps/NectarlinkServices" name="isaiahscape/nectarlink-services" remote="a52sxq-gh" revision="main" />
+</manifest>
