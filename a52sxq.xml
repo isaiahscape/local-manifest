@@ -8,14 +8,14 @@
 
   <!-- Device trees -->
   <project path="device/samsung/a52sxq" name="isaiahscape/android_device_samsung_a52sxq" remote="a52sxq-gh" revision="pixel" />
-  <project path="device/samsung/sm7325-common" name="isaiahscape/android_device_samsung_sm7325-common" remote="a52sxq-gh" revision="pixel-k612" />
+  <project path="device/samsung/sm7325-common" name="isaiahscape/android_device_samsung_sm7325-common" remote="a52sxq-gh" revision="pixel" />
 
-  <!-- Kernel (6.12) -->
-  <project path="kernel/samsung/sm7325" name="isaiahscape/android_kernel_samsung_sm7325" remote="a52sxq-gh" revision="linux-6.12" clone-depth="1" />
+  <!-- Kernel (5.4) -->
+  <project path="kernel/samsung/sm7325" name="LineageOS/android_kernel_samsung_sm7325" remote="a52sxq-gh" revision="lineage-24.0" clone-depth="1" />
 
-  <!-- Vendor (Simon1511) -->
+  <!-- Vendor -->
   <project path="vendor/samsung/a52sxq" name="Simon1511/android_vendor_samsung_a52sxq" remote="a52sxq-gh" revision="lineage-24.0" clone-depth="1" />
-  <project path="vendor/samsung/sm7325-common" name="Simon1511/android_vendor_samsung_sm7325-common" remote="a52sxq-gh" revision="lineage-24.0" clone-depth="1" />
+  <project path="vendor/samsung/sm7325-common" name="isaiahscape/proprietary_vendor_samsung_sm7325-common" remote="a52sxq-gh" revision="lineage-24.0" clone-depth="1" />
 
   <!-- Hardware (from sm7325-common custom.dependencies) -->
   <project path="hardware/samsung" name="isaiahscape/android_hardware_samsung" remote="a52sxq-gh" revision="pixel" />
