@@ -14,8 +14,10 @@ Local manifest for the Samsung Galaxy A52s 5G (`a52sxq`).
 | `hardware/samsung` | isaiahscape/android_hardware_samsung | `pixel` |
 | `hardware/samsung_slsi/nfc` | LineageOS/android_hardware_samsung_slsi_nfc | `lineage-24.0` |
 | `hardware/lineage/generic-ims` | LineageOS/android_hardware_lineage_generic-ims | `lineage-24.0` |
+| `frameworks/base` | isaiahscape/android_frameworks_base | `pixel` |
 | `frameworks/opt/telephony` | isaiahscape/android_frameworks_opt_telephony | `pixel` |
-| `packages/modules/ImsMedia` | LineageOS/android_packages_modules_ImsMedia | `lineage-24.2` |
+| `packages/modules/ImsMedia` | isaiahscape/android_packages_modules_ImsMedia | `pixel` |
+| `packages/modules/ImsStack` | isaiahscape/android_packages_modules_ImsStack | `pixel` |
 | `packages/apps/NectarlinkServices` | isaiahscape/nectarlink-services | `main` |
 
 ## Usage

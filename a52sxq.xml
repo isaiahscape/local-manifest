@@ -22,11 +22,17 @@
   <project path="hardware/samsung_slsi/nfc" name="LineageOS/android_hardware_samsung_slsi_nfc" remote="a52sxq-gh" revision="lineage-24.0" />
   <project path="hardware/lineage/generic-ims" name="LineageOS/android_hardware_lineage_generic-ims" remote="a52sxq-gh" revision="lineage-24.0" />
 
-  <!-- Call fixes: replace the PixelOS telephony and AOSP ImsMedia projects -->
+  <!-- Nectarlink Services permissions -->
+  <remove-project name="PixelOS-AOSP/android_frameworks_base" />
+  <project path="frameworks/base" name="isaiahscape/android_frameworks_base" remote="a52sxq-gh" revision="pixel" groups="pdk-cw-fs,pdk-fs,sysui-studio" />
+
+  <!-- Call fixes: replace the PixelOS telephony and AOSP IMS projects (krazey's ImsMedia and ImsStack on QPR2) -->
   <remove-project name="PixelOS-AOSP/android_frameworks_opt_telephony" />
   <project path="frameworks/opt/telephony" name="isaiahscape/android_frameworks_opt_telephony" remote="a52sxq-gh" revision="pixel" groups="pdk,sysui-studio" />
   <remove-project name="platform/packages/modules/ImsMedia" />
-  <project path="packages/modules/ImsMedia" name="LineageOS/android_packages_modules_ImsMedia" remote="a52sxq-gh" revision="lineage-24.2" groups="pdk" />
+  <project path="packages/modules/ImsMedia" name="isaiahscape/android_packages_modules_ImsMedia" remote="a52sxq-gh" revision="pixel" groups="pdk" />
+  <remove-project name="platform/packages/modules/ImsStack" />
+  <project path="packages/modules/ImsStack" name="isaiahscape/android_packages_modules_ImsStack" remote="a52sxq-gh" revision="pixel" groups="pdk" />
 
   <!-- NectarLink -->
   <project path="packages/apps/NectarlinkServices" name="isaiahscape/nectarlink-services" remote="a52sxq-gh" revision="main" />
