@@ -13,7 +13,7 @@ Local manifest for the Samsung Galaxy A52s 5G (`a52sxq`).
 | `vendor/samsung/sm7325-common` | isaiahscape/proprietary_vendor_samsung_sm7325-common | `lineage-24.0` |
 | `hardware/samsung` | isaiahscape/android_hardware_samsung | `pixel` |
 | `hardware/samsung_slsi/nfc` | LineageOS/android_hardware_samsung_slsi_nfc | `lineage-24.0` |
-| `hardware/lineage/generic-ims` | LineageOS/android_hardware_lineage_generic-ims | `lineage-24.0` |
+| `hardware/lineage/generic-ims` | isaiahscape/android_hardware_lineage_generic-ims | `pixel` |
 | `frameworks/base` | isaiahscape/android_frameworks_base | `pixel` |
 | `frameworks/opt/telephony` | isaiahscape/android_frameworks_opt_telephony | `pixel` |
 | `packages/modules/ImsMedia` | isaiahscape/android_packages_modules_ImsMedia | `pixel` |

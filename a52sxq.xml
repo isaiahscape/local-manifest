@@ -20,7 +20,7 @@
   <!-- Hardware (from sm7325-common custom.dependencies) -->
   <project path="hardware/samsung" name="isaiahscape/android_hardware_samsung" remote="a52sxq-gh" revision="pixel" />
   <project path="hardware/samsung_slsi/nfc" name="LineageOS/android_hardware_samsung_slsi_nfc" remote="a52sxq-gh" revision="lineage-24.0" />
-  <project path="hardware/lineage/generic-ims" name="LineageOS/android_hardware_lineage_generic-ims" remote="a52sxq-gh" revision="lineage-24.0" />
+  <project path="hardware/lineage/generic-ims" name="isaiahscape/android_hardware_lineage_generic-ims" remote="a52sxq-gh" revision="pixel" />
 
   <!-- Nectarlink Services permissions -->
   <remove-project name="PixelOS-AOSP/android_frameworks_base" />
