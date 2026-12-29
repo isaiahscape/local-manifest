@@ -11,7 +11,7 @@
   <project path="device/samsung/sm7325-common" name="isaiahscape/android_device_samsung_sm7325-common" remote="a52sxq-gh" revision="pixel" />
 
   <!-- Kernel (5.4) -->
-  <project path="kernel/samsung/sm7325" name="LineageOS/android_kernel_samsung_sm7325" remote="a52sxq-gh" revision="lineage-24.0" clone-depth="1" />
+  <project path="kernel/samsung/sm7325" name="isaiahscape/android_kernel_samsung_sm7325-5.4" remote="a52sxq-gh" revision="pixel" clone-depth="1" />
 
   <!-- Vendor -->
   <project path="vendor/samsung/a52sxq" name="Simon1511/android_vendor_samsung_a52sxq" remote="a52sxq-gh" revision="lineage-24.0" clone-depth="1" />
@@ -21,6 +21,12 @@
   <project path="hardware/samsung" name="isaiahscape/android_hardware_samsung" remote="a52sxq-gh" revision="pixel" />
   <project path="hardware/samsung_slsi/nfc" name="LineageOS/android_hardware_samsung_slsi_nfc" remote="a52sxq-gh" revision="lineage-24.0" />
   <project path="hardware/lineage/generic-ims" name="LineageOS/android_hardware_lineage_generic-ims" remote="a52sxq-gh" revision="lineage-24.0" />
+
+  <!-- Call fixes: replace the PixelOS telephony and AOSP ImsMedia projects -->
+  <remove-project name="PixelOS-AOSP/android_frameworks_opt_telephony" />
+  <project path="frameworks/opt/telephony" name="isaiahscape/android_frameworks_opt_telephony" remote="a52sxq-gh" revision="pixel" groups="pdk,sysui-studio" />
+  <remove-project name="platform/packages/modules/ImsMedia" />
+  <project path="packages/modules/ImsMedia" name="LineageOS/android_packages_modules_ImsMedia" remote="a52sxq-gh" revision="lineage-24.2" groups="pdk" />
 
   <!-- NectarLink -->
   <project path="packages/apps/NectarlinkServices" name="isaiahscape/nectarlink-services" remote="a52sxq-gh" revision="main" />

@@ -8,12 +8,14 @@ Local manifest for the Samsung Galaxy A52s 5G (`a52sxq`).
 |---|---|---|
 | `device/samsung/a52sxq` | isaiahscape/android_device_samsung_a52sxq | `pixel` |
 | `device/samsung/sm7325-common` | isaiahscape/android_device_samsung_sm7325-common | `pixel` |
-| `kernel/samsung/sm7325` | LineageOS/android_kernel_samsung_sm7325 | `lineage-24.0` |
+| `kernel/samsung/sm7325` | isaiahscape/android_kernel_samsung_sm7325-5.4 | `pixel` |
 | `vendor/samsung/a52sxq` | Simon1511/android_vendor_samsung_a52sxq | `lineage-24.0` |
 | `vendor/samsung/sm7325-common` | isaiahscape/proprietary_vendor_samsung_sm7325-common | `lineage-24.0` |
 | `hardware/samsung` | isaiahscape/android_hardware_samsung | `pixel` |
 | `hardware/samsung_slsi/nfc` | LineageOS/android_hardware_samsung_slsi_nfc | `lineage-24.0` |
 | `hardware/lineage/generic-ims` | LineageOS/android_hardware_lineage_generic-ims | `lineage-24.0` |
+| `frameworks/opt/telephony` | isaiahscape/android_frameworks_opt_telephony | `pixel` |
+| `packages/modules/ImsMedia` | LineageOS/android_packages_modules_ImsMedia | `lineage-24.2` |
 | `packages/apps/NectarlinkServices` | isaiahscape/nectarlink-services | `main` |
 
 ## Usage
