@@ -34,6 +34,10 @@
   <remove-project name="platform/packages/modules/ImsStack" />
   <project path="packages/modules/ImsStack" name="isaiahscape/android_packages_modules_ImsStack" remote="a52sxq-gh" revision="pixel" groups="pdk" />
 
+  <!-- System updates, using the feed in isaiahscape/a52sxq-ota -->
+  <remove-project name="PixelOS-AOSP/android_packages_apps_Updater" />
+  <project path="packages/apps/Updater" name="isaiahscape/android_packages_apps_Updater" remote="a52sxq-gh" revision="pixel" />
+
   <!-- NectarLink -->
   <project path="packages/apps/NectarlinkServices" name="isaiahscape/nectarlink-services" remote="a52sxq-gh" revision="main" />
 </manifest>

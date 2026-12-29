@@ -18,6 +18,7 @@ Local manifest for the Samsung Galaxy A52s 5G (`a52sxq`).
 | `frameworks/opt/telephony` | isaiahscape/android_frameworks_opt_telephony | `pixel` |
 | `packages/modules/ImsMedia` | isaiahscape/android_packages_modules_ImsMedia | `pixel` |
 | `packages/modules/ImsStack` | isaiahscape/android_packages_modules_ImsStack | `pixel` |
+| `packages/apps/Updater` | isaiahscape/android_packages_apps_Updater | `pixel` |
 | `packages/apps/NectarlinkServices` | isaiahscape/nectarlink-services | `main` |
 
 ## Usage
